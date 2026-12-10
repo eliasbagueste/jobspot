@@ -138,7 +138,7 @@ require_once __DIR__ . '/../includes/header.php';
             <div class="job-meta">
                 <span>📅 Applied on <?= date('d/m/Y', strtotime($app['applied_at'])); ?></span>
                 <?php if (!empty($app['cv_pdf_path'])): ?>
-                    <a href="<?= BASE_URL . '/' . htmlspecialchars($app['cv_pdf_path']); ?>"
+                    <a href="<?= BASE_URL . '/download-cv.php?application=' . (int) $app['id']; ?>"
                        target="_blank"
                        class="btn-edit"
                        style="font-size:0.8rem; padding:0.2rem 0.6rem;">
