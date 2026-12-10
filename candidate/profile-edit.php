@@ -161,7 +161,7 @@ require_once __DIR__ . '/../includes/header.php';
             <?php if (!empty($profile['cv_pdf_path'])): ?>
                 <p style="margin-bottom:0.5rem; font-size:0.9rem; color:#374151;">
                     Current CV:
-                    <a href="<?= BASE_URL . '/' . htmlspecialchars($profile['cv_pdf_path']); ?>"
+                    <a href="<?= BASE_URL . '/download-cv.php'; ?>"
                        target="_blank" class="btn-link">
                         📄 View CV
                     </a>
